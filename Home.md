@@ -54,4 +54,8 @@ I have joined Coursera Machine Learning to start with Data Science. My current p
 * Serialization
 
 > SQL
+***
+
+
 * Joins
+
