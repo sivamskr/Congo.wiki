@@ -9,6 +9,8 @@ Things are going faster than what I thought they were. I need to compete.At this
 I have joined Coursera Machine Learning to start with Data Science. My current project can make things easy for me. I should not forget the  Big Data as it is.
 
 > Machine Learning
+***
+
 
 * Supervised Learning
 * Unsupervised Learning
@@ -24,6 +26,8 @@ I have joined Coursera Machine Learning to start with Data Science. My current p
 
 
 > Big Data
+***
+
 
 * Hadoop Architecture
 * HDFS
@@ -39,6 +43,8 @@ I have joined Coursera Machine Learning to start with Data Science. My current p
 * Mahout
 
 > Java/J2EE
+***
+
 
 * Basics
 * OOPS
