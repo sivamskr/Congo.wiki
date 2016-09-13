@@ -52,3 +52,6 @@ I have joined Coursera Machine Learning to start with Data Science. My current p
 * Thread
 * Files
 * Serialization
+
+> SQL
+* Joins
